@@ -1,0 +1,6 @@
+﻿# 文言ファイル:1行に「分類|文言」。分類を省くと「その他」。# で始まる行はコメント
+# 文言は大文字・小文字を区別せず、行の中に含まれていれば当たりです
+エラー|Communication timeout
+エラー|Motor overload
+警告|Temperature high
+警告|Retry count exceeded

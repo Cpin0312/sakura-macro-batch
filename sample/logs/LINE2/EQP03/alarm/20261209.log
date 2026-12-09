@@ -1,0 +1,22 @@
+2026/12/09 07:24:00 [ALARM] Servo12 fault
+    unit=U1
+    code=E115
+2026/12/09 07:48:00 [WARN] Communication timeout
+    unit=U2
+    code=E626
+2026/12/09 07:49:00 [WARN] Communication timeout
+    retry
+2026/12/09 07:50:00 [WARN] Communication timeout
+    retry
+2026/12/09 10:11:00 [WARN] Temperature high
+    unit=U4
+    code=E208
+2026/12/09 12:21:00 [WARN] Communication timeout
+    unit=U4
+    code=E659
+2026/12/09 12:22:00 [WARN] Communication timeout
+    retry
+2026/12/09 12:23:00 [WARN] Communication timeout
+    retry
+2026/12/09 12:33:00 [ERROR] 真空ポンプ異常
+    詳細=吸引不足

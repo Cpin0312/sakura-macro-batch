@@ -1,0 +1,20 @@
+2026/12/01 07:36:00 [ALARM] Servo12 fault
+    unit=U3
+    code=E727
+2026/12/01 10:05:00 [WARN] Communication timeout
+    unit=U2
+    code=E809
+2026/12/01 10:06:00 [WARN] Communication timeout
+    retry
+2026/12/01 10:07:00 [WARN] Communication timeout
+    retry
+2026/12/01 11:37:00 [ALARM] Servo12 fault
+    unit=U4
+    code=E619
+2026/12/01 13:00:00 [WARN] Communication timeout
+    unit=U3
+    code=E672
+2026/12/01 13:01:00 [WARN] Communication timeout
+    retry
+2026/12/01 13:02:00 [WARN] Communication timeout
+    retry

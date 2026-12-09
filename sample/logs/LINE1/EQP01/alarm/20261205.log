@@ -1,0 +1,16 @@
+2026/12/05 08:23:00 [ALARM] Motor overload
+    unit=U2
+    code=E183
+2026/12/05 11:10:00 [WARN] Temperature high
+    unit=U4
+    code=E996
+2026/12/05 12:57:00 [WARN] Communication timeout
+    unit=U4
+    code=E394
+2026/12/05 12:58:00 [WARN] Communication timeout
+    retry
+2026/12/05 12:59:00 [WARN] Communication timeout
+    retry
+2026/12/05 15:54:00 [ALARM] Motor overload
+    unit=U1
+    code=E624

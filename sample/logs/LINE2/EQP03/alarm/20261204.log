@@ -1,0 +1,16 @@
+2026/12/04 08:46:00 [ALARM] Servo12 fault
+    unit=U2
+    code=E465
+2026/12/04 10:27:00 [WARN] Temperature high
+    unit=U3
+    code=E119
+2026/12/04 12:13:00 [WARN] Communication timeout
+    unit=U4
+    code=E551
+2026/12/04 12:14:00 [WARN] Communication timeout
+    retry
+2026/12/04 12:15:00 [WARN] Communication timeout
+    retry
+2026/12/04 12:39:00 [ALARM] Servo12 fault
+    unit=U3
+    code=E629

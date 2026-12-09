@@ -1,0 +1,12 @@
+2026/12/01 08:42:00 [ALARM] Motor overload
+    unit=U4
+    code=E766
+2026/12/01 09:14:00 [ALARM] Motor overload
+    unit=U1
+    code=E474
+2026/12/01 12:03:00 [ALARM] Motor overload
+    unit=U2
+    code=E138
+2026/12/01 12:45:00 [WARN] Temperature high
+    unit=U4
+    code=E171

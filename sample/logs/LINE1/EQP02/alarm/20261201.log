@@ -1,0 +1,12 @@
+2026/12/01 09:58:00 [ALARM] Servo3 fault
+    unit=U1
+    code=E567
+2026/12/01 12:41:00 [WARN] Retry count exceeded
+    unit=U4
+    code=E508
+2026/12/01 14:41:00 [ALARM] Motor overload
+    unit=U4
+    code=E749
+2026/12/01 16:43:00 [ALARM] Motor overload
+    unit=U2
+    code=E168

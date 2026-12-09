@@ -1,0 +1,20 @@
+2026/12/06 09:07:00 [ALARM] Motor overload
+    unit=U3
+    code=E255
+2026/12/06 11:32:00 [WARN] Temperature high
+    unit=U1
+    code=E784
+2026/12/06 12:11:00 [WARN] Communication timeout
+    unit=U3
+    code=E448
+2026/12/06 12:12:00 [WARN] Communication timeout
+    retry
+2026/12/06 12:13:00 [WARN] Communication timeout
+    retry
+2026/12/06 14:02:00 [WARN] Communication timeout
+    unit=U4
+    code=E693
+2026/12/06 14:03:00 [WARN] Communication timeout
+    retry
+2026/12/06 14:04:00 [WARN] Communication timeout
+    retry

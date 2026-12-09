@@ -1,0 +1,12 @@
+2026/12/05 07:43:00 [ALARM] Servo3 fault
+    unit=U3
+    code=E630
+2026/12/05 09:36:00 [ALARM] Motor overload
+    unit=U3
+    code=E890
+2026/12/05 10:53:00 [ALARM] Servo3 fault
+    unit=U3
+    code=E751
+2026/12/05 12:10:00 [ALARM] Servo3 fault
+    unit=U2
+    code=E925

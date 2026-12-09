@@ -1,0 +1,24 @@
+2026/12/07 09:16:00 [ALARM] Motor overload
+    unit=U1
+    code=E376
+2026/12/07 11:37:00 [WARN] Communication timeout
+    unit=U1
+    code=E162
+2026/12/07 11:38:00 [WARN] Communication timeout
+    retry
+2026/12/07 11:39:00 [WARN] Communication timeout
+    retry
+2026/12/07 13:18:00 [WARN] Communication timeout
+    unit=U4
+    code=E391
+2026/12/07 13:19:00 [WARN] Communication timeout
+    retry
+2026/12/07 13:20:00 [WARN] Communication timeout
+    retry
+2026/12/07 15:18:00 [WARN] Communication timeout
+    unit=U3
+    code=E123
+2026/12/07 15:19:00 [WARN] Communication timeout
+    retry
+2026/12/07 15:20:00 [WARN] Communication timeout
+    retry

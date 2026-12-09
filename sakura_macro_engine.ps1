@@ -34,7 +34,9 @@ function Split-MacroArgs([string]$s) {
             while ($i -lt $n -and $s[$i] -ne $q) {
                 if ($s[$i] -eq '\' -and $i + 1 -lt $n) {
                     $i++
-                    switch ($s[$i]) { 'n' { [void]$sb.Append("`n") } 't' { [void]$sb.Append("`t") } default { [void]$sb.Append($s[$i]) } }
+                    # \\ \' \" は1文字に、それ以外(\d \n など)は正規表現のためにそのまま残す
+                    $e = [string]$s[$i]
+                    if ($e -eq '\' -or $e -eq "'" -or $e -eq '"') { [void]$sb.Append($e) } else { [void]$sb.Append('\' + $e) }
                 } else { [void]$sb.Append($s[$i]) }
                 $i++
             }

@@ -1,0 +1,10 @@
+﻿# 文言ファイル:1行に「分類|文言」。分類を省くと「その他」。# で始まる行はコメント
+# 文言は大文字・小文字を区別せず、行の中に含まれていれば当たり
+# 「分類|re:正規表現」で正規表現(例:番号違いをまとめる)
+# 分類を「除外」にすると、その行は数えず、未登録にも入れない
+エラー|Motor overload
+エラー|Communication timeout
+エラー|re:Servo\d+ fault
+警告|Temperature high
+警告|Retry count exceeded
+除外|Heartbeat delayed

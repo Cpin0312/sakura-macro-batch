@@ -1,0 +1,6 @@
+2026/12/08 10:00:00 [INFO] Heartbeat OK
+2026/12/08 10:05:00 [WARN] Heartbeat delayed
+    delay=3s
+2026/12/08 11:30:00 [INFO] Heartbeat OK
+2026/12/08 11:35:00 [WARN] Heartbeat delayed
+    delay=3s

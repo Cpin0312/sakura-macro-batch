@@ -1,0 +1,20 @@
+2026/12/09 09:02:00 [WARN] Communication timeout
+    unit=U3
+    code=E240
+2026/12/09 09:03:00 [WARN] Communication timeout
+    retry
+2026/12/09 09:04:00 [WARN] Communication timeout
+    retry
+2026/12/09 11:14:00 [WARN] Communication timeout
+    unit=U3
+    code=E823
+2026/12/09 11:15:00 [WARN] Communication timeout
+    retry
+2026/12/09 11:16:00 [WARN] Communication timeout
+    retry
+2026/12/09 13:22:00 [WARN] Temperature high
+    unit=U4
+    code=E336
+2026/12/09 14:20:00 [ALARM] Motor overload
+    unit=U2
+    code=E254

@@ -1,0 +1,20 @@
+2026/12/06 07:58:00 [WARN] Communication timeout
+    unit=U4
+    code=E817
+2026/12/06 07:59:00 [WARN] Communication timeout
+    retry
+2026/12/06 08:00:00 [WARN] Communication timeout
+    retry
+2026/12/06 09:43:00 [WARN] Temperature high
+    unit=U3
+    code=E158
+2026/12/06 10:49:00 [ALARM] Servo12 fault
+    unit=U1
+    code=E375
+2026/12/06 11:13:00 [WARN] Communication timeout
+    unit=U1
+    code=E920
+2026/12/06 11:14:00 [WARN] Communication timeout
+    retry
+2026/12/06 11:15:00 [WARN] Communication timeout
+    retry

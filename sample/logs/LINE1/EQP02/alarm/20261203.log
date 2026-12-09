@@ -1,0 +1,14 @@
+2026/12/03 08:13:00 [ALARM] Servo3 fault
+    unit=U4
+    code=E252
+2026/12/03 09:37:00 [WARN] Retry count exceeded
+    unit=U3
+    code=E585
+2026/12/03 10:28:00 [ALARM] Motor overload
+    unit=U4
+    code=E577
+2026/12/03 12:50:00 [WARN] Retry count exceeded
+    unit=U3
+    code=E187
+2026/12/03 13:20:00 [ERROR] Vacuum pressure low 28kPa
+    valve=V2

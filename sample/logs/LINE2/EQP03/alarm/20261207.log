@@ -1,0 +1,16 @@
+2026/12/07 08:26:00 [WARN] Temperature high
+    unit=U2
+    code=E168
+2026/12/07 09:53:00 [WARN] Temperature high
+    unit=U4
+    code=E111
+2026/12/07 11:39:00 [WARN] Communication timeout
+    unit=U4
+    code=E374
+2026/12/07 11:40:00 [WARN] Communication timeout
+    retry
+2026/12/07 11:41:00 [WARN] Communication timeout
+    retry
+2026/12/07 14:40:00 [WARN] Temperature high
+    unit=U1
+    code=E639

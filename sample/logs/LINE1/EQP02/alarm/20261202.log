@@ -1,0 +1,12 @@
+2026/12/02 08:13:00 [WARN] Retry count exceeded
+    unit=U2
+    code=E212
+2026/12/02 10:00:00 [ALARM] Servo3 fault
+    unit=U1
+    code=E204
+2026/12/02 10:20:00 [ALARM] Servo3 fault
+    unit=U2
+    code=E649
+2026/12/02 11:05:00 [WARN] Retry count exceeded
+    unit=U1
+    code=E172

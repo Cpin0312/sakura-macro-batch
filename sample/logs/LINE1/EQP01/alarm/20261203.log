@@ -1,0 +1,26 @@
+2026/12/03 07:31:00 [WARN] Communication timeout
+    unit=U2
+    code=E396
+2026/12/03 07:32:00 [WARN] Communication timeout
+    retry
+2026/12/03 07:33:00 [WARN] Communication timeout
+    retry
+2026/12/03 09:40:00 [ALARM] Motor overload
+    unit=U1
+    code=E684
+2026/12/03 11:18:00 [WARN] Communication timeout
+    unit=U2
+    code=E205
+2026/12/03 11:19:00 [WARN] Communication timeout
+    retry
+2026/12/03 11:20:00 [WARN] Communication timeout
+    retry
+2026/12/03 14:08:00 [WARN] Communication timeout
+    unit=U2
+    code=E481
+2026/12/03 14:09:00 [WARN] Communication timeout
+    retry
+2026/12/03 14:10:00 [WARN] Communication timeout
+    retry
+2026/12/03 14:40:00 [ERROR] Vacuum pressure low 22kPa
+    valve=V2

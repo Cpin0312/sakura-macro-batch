@@ -1,0 +1,5 @@
+// サンプル:日付で始まらない行を、前の行につなげて「1件1行」にする
+S_GoFileTop(0);
+S_ReplaceAll('\\n(?!\\d{4}/)', ' ', 4);
+S_FileSave();
+S_ExitAll();

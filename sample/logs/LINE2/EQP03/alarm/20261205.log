@@ -1,0 +1,12 @@
+2026/12/05 09:59:00 [ALARM] Servo12 fault
+    unit=U1
+    code=E215
+2026/12/05 11:17:00 [WARN] Temperature high
+    unit=U1
+    code=E371
+2026/12/05 12:46:00 [WARN] Temperature high
+    unit=U2
+    code=E376
+2026/12/05 13:39:00 [ALARM] Servo12 fault
+    unit=U3
+    code=E515

@@ -1,0 +1,24 @@
+2026/12/07 08:49:00 [WARN] Retry count exceeded
+    unit=U1
+    code=E325
+2026/12/07 09:35:00 [ALARM] Motor overload
+    unit=U4
+    code=E301
+2026/12/07 11:21:00 [ALARM] Motor overload
+    unit=U4
+    code=E739
+2026/12/07 14:17:00 [ALARM] Motor overload
+    unit=U4
+    code=E768
+2026/12/07 16:05:00 [ALARM] Servo3 fault
+    unit=U1
+    code=E954
+2026/12/07 16:55:00 [WARN] Retry count exceeded
+    unit=U2
+    code=E589
+2026/12/07 18:00:00 [WARN] Retry count exceeded
+    unit=U3
+    code=E188
+2026/12/07 20:01:00 [WARN] Retry count exceeded
+    unit=U4
+    code=E861

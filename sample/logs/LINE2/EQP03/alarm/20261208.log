@@ -1,0 +1,18 @@
+2026/12/08 08:21:00 [WARN] Temperature high
+    unit=U2
+    code=E368
+2026/12/08 08:53:00 [WARN] Temperature high
+    unit=U2
+    code=E419
+2026/12/08 11:53:00 [ALARM] Servo12 fault
+    unit=U2
+    code=E396
+2026/12/08 14:07:00 [WARN] Communication timeout
+    unit=U2
+    code=E377
+2026/12/08 14:08:00 [WARN] Communication timeout
+    retry
+2026/12/08 14:09:00 [WARN] Communication timeout
+    retry
+2026/12/08 14:39:00 [ERROR] Vacuum pressure low 54kPa
+    valve=V2

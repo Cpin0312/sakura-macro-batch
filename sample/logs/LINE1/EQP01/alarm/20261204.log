@@ -1,0 +1,20 @@
+2026/12/04 09:40:00 [WARN] Communication timeout
+    unit=U1
+    code=E677
+2026/12/04 09:41:00 [WARN] Communication timeout
+    retry
+2026/12/04 09:42:00 [WARN] Communication timeout
+    retry
+2026/12/04 10:17:00 [WARN] Communication timeout
+    unit=U2
+    code=E608
+2026/12/04 10:18:00 [WARN] Communication timeout
+    retry
+2026/12/04 10:19:00 [WARN] Communication timeout
+    retry
+2026/12/04 12:55:00 [WARN] Temperature high
+    unit=U3
+    code=E576
+2026/12/04 15:44:00 [WARN] Temperature high
+    unit=U3
+    code=E406
